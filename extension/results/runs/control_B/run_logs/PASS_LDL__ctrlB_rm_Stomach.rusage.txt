@@ -1,0 +1,1 @@
+RUSAGE wall_s=611.3 user_s=877.4 sys_s=19.6 maxrss_MB=951 exit=0

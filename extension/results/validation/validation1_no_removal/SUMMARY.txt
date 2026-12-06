@@ -1,0 +1,4 @@
+Validation 1: modified script with no removal vs unmodified script
+traits: 78  byte-identical: 78  different: 0  missing: 0
+largest abs difference among differing files: 0.0
+VERDICT: PASS (byte-identical)

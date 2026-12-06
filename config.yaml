@@ -1,0 +1,44 @@
+# Run configuration for  bash tcsc.sh <stage>.
+#
+# Format: flat "key: value" lines (no nesting, no lists). Text after " #" is a comment.
+# Relative paths are relative to the repository root; "~" is your home directory.
+# Fill in the two SITE blocks for your cluster. The values below are the ones we used.
+
+# ---- SITE: software ----------------------------------------------------------------------------------------------
+conda_sh: ~/miniconda3/etc/profile.d/conda.sh   # conda initialisation script: "$(conda info --base)/etc/profile.d/conda.sh"
+conda_env: tcsc                                 # name of the R 3.6.1 environment (created by: bash tcsc.sh setup)
+python: ~/miniconda3/bin/python3                # any Python >= 3.6; only the standard library is used
+
+# ---- SITE: SLURM -------------------------------------------------------------------------------------------------
+slurm_partition: short1      # empty = your cluster's default partition
+slurm_account:               # empty = no --account
+slurm_extra:                 # any other sbatch options, for example: --qos=normal
+max_parallel: 26             # TCSC runs in progress at the same time
+cpus_per_task: 2             # per TCSC run (BLAS is fixed at 2 threads, as in our runs)
+mem_per_task: 4G             # per TCSC run; the peak we measured is 1.2 GB
+time_per_task: 01:00:00      # per TCSC run; the longest we measured is 40 min
+
+# ---- inputs: created by `bash tcsc.sh setup`, or point these at copies you already have ----------------------------
+upstream_dir: external/TCSC      # authors' repository at the pinned commit (4.5 GB)
+twas_dir: data/TWAS_sumstats     # released TWAS z-scores (5,681 files, 0.17 GB)
+
+# ---- this run ----------------------------------------------------------------------------------------------------
+runs_dir: runs                   # directory that holds your runs; may be anywhere, for example /scratch/<you>/tcsc_runs
+run_name: rerun                  # all output goes to <runs_dir>/<run_name>/ ; the committed results are never overwritten
+validation1_same_node: false     # true = run every no-removal validation task on the compute node that ran the same
+                                 # trait in the reproduction. Needed for byte-identical output; otherwise the two
+                                 # agree to about 1e-14.
+
+# ---- extension: which tissues are removed --------------------------------------------------------------------------
+# The values below are the design of the committed results. Change them to ask your own question; `bash tcsc.sh verify`
+# then checks the reproduction and the two validations only, because our removal results belong to this design.
+# An empty value means the default shown here; write "none" to switch a list off. Use a new run_name for a new design.
+removal_sets: main, control_A, control_B     # which sets to run: any of main, control_A, control_B, custom
+main_fdr: 0.05                   # main: remove, one at a time, every tissue with FDR < main_fdr for its trait
+main_extra_pairs: PASS_Glaucoma_Craig2020:Artery_Aorta    # main: also these trait:tissue pairs (comma-separated), flagged
+                                 # borderline. This one has FDR 0.0523 and is counted at 5% in the paper.
+control_fdr: 0.10                # controls: a tissue is "not significant" for a trait if its FDR >= control_fdr
+control_A_seed: 20261129         # control_A: one random not-significant tissue for each trait of main
+control_B_traits: PASS_LDL, PASS_HDL, PASS_Glaucoma_Craig2020    # control_B: every not-significant tissue of these
+                                 # traits, one at a time. "main" = every trait of main.
+custom_removals: none            # custom: a file with one removal per line, "<trait> <tissue>"; add custom to removal_sets

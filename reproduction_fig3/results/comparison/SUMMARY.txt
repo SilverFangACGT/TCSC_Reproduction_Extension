@@ -1,0 +1,16 @@
+Fig. 3 reproduction: comparison summary
+traits in traits.tsv: 78; outputs found: 78; missing outputs: none
+traits compared row-by-row with the authors' Primaryanalysis file: 76
+cells compared: 18240; FAIL: 0
+  h2_ge_t    vs TCSC_h2      (printed precision): traits with any FAIL = 0; max relative diff over all traits = 4.66e-07
+  h2_ge_t_se vs TCSC_JKSE    (printed precision): traits with any FAIL = 0; max relative diff over all traits = 4.06e-07
+  NomP       vs TCSC_JKP     (printed precision): traits with any FAIL = 0; max relative diff over all traits = 4.48e-07
+  FDRP       vs TCSC_FDRP    (printed precision): traits with any FAIL = 0; max relative diff over all traits = 2.66e-07
+  Proph2     vs prop_h2g     (abs 1e-10): traits with any FAIL = 0; max relative diff over all traits = 9.39e-12
+  Proph2_se  vs prop_h2g_se  (abs 1e-10): traits with any FAIL = 0; max relative diff over all traits = 1.57e-13
+traits with tissue order not identical: 0; traits with NA/tissue mismatches: 0
+FDR<0.05 pairs (AllTissues excluded): ours 20, paper file 20; traits whose FDR<0.05 set differs: none
+traits whose FDR<0.10 set differs: none
+Supp. Table 5 (21 pairs = Fig. 3 source data) matched in our output (pi and FDR within 1e-8): 21 / 21
+released-only PASS_BDSCZ_Ruderfer2018: tissues with FDR<=0.10: none
+released-only PASS_SCZvsBD_Ruderfer2018: tissues with FDR<=0.10: Whole_Blood (0.00468)

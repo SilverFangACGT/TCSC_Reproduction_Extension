@@ -1,0 +1,7 @@
+Validation 2: 16 small tissues removed (23 remain) vs the authors' Secondaryanalysis_n320
+traits compared: 76  missing outputs: 0 
+cells: 10944  FAIL: 0  traits with >=1 FAIL: 0
+pi correlation across all trait-tissue cells: 1.000000  (n=1748)
+FDR<0.05: ours 21, authors 21, shared 21; only ours []; only authors []
+FDR<0.1: ours 31, authors 31, shared 31; only ours []; only authors []
+VERDICT: PASS

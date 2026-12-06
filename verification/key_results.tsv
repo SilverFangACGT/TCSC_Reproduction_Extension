@@ -1,0 +1,42 @@
+section	item	expected	found	status
+Reproduction	traits run	78	78	MATCH
+Reproduction	meta-tissues per trait (AllTissues excluded)	39	39	MATCH
+Reproduction	traits matched to the authors' results file	76	76	MATCH
+Reproduction	values compared (76 x 40 x 6)	18240	18240	MATCH
+Reproduction	values outside tolerance	0	0	MATCH
+Reproduction	max |difference| in pi	3.0e-15	3.0e-15	MATCH
+Reproduction	pairs with FDR < 5% (76 traits)	20	20	MATCH
+Reproduction	pairs with FDR < 10% (76 traits)	26	26	MATCH
+Reproduction	traits whose FDR<5% or FDR<10% set differs from the authors'	0	0	MATCH
+Reproduction	Supp. Table 5 pairs matched (pi and FDR)	21/21	21/21	MATCH
+Reproduction	Glaucoma-aortic artery FDR	0.0523	0.0523	MATCH
+Reproduction	SCZvsBD-whole blood FDR	0.0047	0.0047	MATCH
+Reproduction	BDSCZ tissues with FDR < 10%	0	0	MATCH
+Validation	no-removal runs equal to the runs of the unmodified script within 1e-10	78/78	78/78	MATCH
+Validation	  of which byte-identical (78/78 needs the same compute node for both runs)	78/78	78/78	MATCH
+Validation	23-tissue analysis: values compared	10944	10944	MATCH
+Validation	23-tissue analysis: values outside tolerance	0	0	MATCH
+Extension	main removals	21	21	MATCH
+Extension	distinct traits in the main removals	17	17	MATCH
+Extension	borderline main removals (Glaucoma-aortic artery)	1	1	MATCH
+Extension	Control A removals	17	17	MATCH
+Extension	Control B removals	113	113	MATCH
+Extension	Control B traits	PASS_Glaucoma_Craig2020,PASS_HDL,PASS_LDL	PASS_Glaucoma_Craig2020,PASS_HDL,PASS_LDL	MATCH
+Extension	jackknife blocks per run (no-removal, main, controls)	200	200	MATCH
+Extension	block mode of main and control runs (paired with the full panel)	full	full	MATCH
+Extension	median retained fraction R, 20 non-borderline removals	0.97	0.97	MATCH
+Extension	median retained fraction R, all 21 removals	0.97	0.97	MATCH
+Extension	R (95% CI), total protein - fibroblasts	0.75 [0.58, 0.93]	0.75 [0.58, 0.93]	MATCH
+Extension	R (95% CI), RBC distribution width - whole blood	0.78 [0.58, 0.97]	0.78 [0.58, 0.97]	MATCH
+Extension	top-1 recipient hits	9/21	9/21	MATCH
+Extension	top-2 recipient hits	11/21	11/21	MATCH
+Extension	liver removals: top-1 hits	0/5	0/5	MATCH
+Extension	whole-blood removals	10	10	MATCH
+Extension	distinct removed tissues	7	7	MATCH
+Extension	r, aortic artery - tibial artery (predicted recipient)	0.89	0.89	MATCH
+Extension	liver: highest r with any other tissue	0.72	0.72	MATCH
+Extension	DBP - aortic artery: top gainer	Artery_Tibial	Artery_Tibial	MATCH
+Extension	median max|delta pi|: main, Control A, Control B	0.023, 0.012, 0.010	0.023, 0.012, 0.010	MATCH
+Extension	main removals with a newly significant tissue (FDR < 5%)	0	0	MATCH
+Extension	Control B removals with pi > 0.05: top-1 hits	9/17	9/17	MATCH
+Extension	Table 1 (tissue:removals:top-1:top-2)	Whole_Blood:10:5:6;Liver:5:0:0;Artery_Aorta:2:2:2;Adipose_Subcutaneous:1:0:1;Brain_Cerebellum:1:1:1;Cells_Cultured_fibroblasts:1:0:0;Heart_Left_Ventricle:1:1:1	Whole_Blood:10:5:6;Liver:5:0:0;Artery_Aorta:2:2:2;Adipose_Subcutaneous:1:0:1;Brain_Cerebellum:1:1:1;Cells_Cultured_fibroblasts:1:0:0;Heart_Left_Ventricle:1:1:1	MATCH

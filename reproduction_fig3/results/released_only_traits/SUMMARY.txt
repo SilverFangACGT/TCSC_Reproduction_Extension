@@ -1,0 +1,32 @@
+--- ours=BDSCZ_as_Bipolar (trait PASS_BDSCZ_Ruderfer2018) vs authors' rows for PASS_BipolarDisorder_Ruderfer2018
+tissues compared: 40 (authors 40, ours 40)
+h2_ge_t: max|diff|=8.839e-02  max rel=2.566e+01  Pearson r=0.857792
+P:       max|diff|=6.428e-01  Pearson r=0.554887
+--- ours=SCZvsBD_as_Bipolar (trait PASS_SCZvsBD_Ruderfer2018) vs authors' rows for PASS_BipolarDisorder_Ruderfer2018
+tissues compared: 40 (authors 40, ours 40)
+h2_ge_t: max|diff|=3.391e-02  max rel=1.689e+01  Pearson r=0.560259
+P:       max|diff|=9.492e-01  Pearson r=0.286084
+--- ours=BDSCZ_as_Scz (trait PASS_BDSCZ_Ruderfer2018) vs authors' rows for PASS_Schizophrenia_Pardinas2018
+tissues compared: 40 (authors 40, ours 40)
+h2_ge_t: max|diff|=1.432e-02  max rel=4.109e+02  Pearson r=0.908682
+P:       max|diff|=6.111e-01  Pearson r=0.590364
+--- ours=SCZvsBD_as_Scz (trait PASS_SCZvsBD_Ruderfer2018) vs authors' rows for PASS_Schizophrenia_Pardinas2018
+tissues compared: 40 (authors 40, ours 40)
+h2_ge_t: max|diff|=5.085e-02  max rel=1.729e+01  Pearson r=0.678712
+P:       max|diff|=7.219e-01  Pearson r=0.407394
+--- ours=BDSCZ_own (trait PASS_BDSCZ_Ruderfer2018) vs authors' rows for PASS_BipolarDisorder_Ruderfer2018
+tissues compared: 40 (authors 40, ours 40)
+h2_ge_t: max|diff|=1.611e-02  max rel=9.320e+00  Pearson r=0.857792
+P:       max|diff|=6.428e-01  Pearson r=0.554887
+--- ours=BDSCZ_own (trait PASS_BDSCZ_Ruderfer2018) vs authors' rows for PASS_Schizophrenia_Pardinas2018
+tissues compared: 40 (authors 40, ours 40)
+h2_ge_t: max|diff|=1.634e-02  max rel=3.607e+02  Pearson r=0.908682
+P:       max|diff|=6.111e-01  Pearson r=0.590364
+--- ours=SCZvsBD_own (trait PASS_SCZvsBD_Ruderfer2018) vs authors' rows for PASS_BipolarDisorder_Ruderfer2018
+tissues compared: 40 (authors 40, ours 40)
+h2_ge_t: max|diff|=3.430e-02  max rel=1.803e+01  Pearson r=0.560259
+P:       max|diff|=9.492e-01  Pearson r=0.286084
+--- ours=SCZvsBD_own (trait PASS_SCZvsBD_Ruderfer2018) vs authors' rows for PASS_Schizophrenia_Pardinas2018
+tissues compared: 40 (authors 40, ours 40)
+h2_ge_t: max|diff|=2.845e-02  max rel=4.344e+01  Pearson r=0.678712
+P:       max|diff|=7.219e-01  Pearson r=0.407394

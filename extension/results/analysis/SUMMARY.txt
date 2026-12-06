@@ -1,0 +1,33 @@
+Conditions analysed: main 21, control_A 17, control_B 113
+
+MAIN (removed tissue: pi_full -> dAll [SE], retained; top gainer dpi [z]; recipient hit strict/top2)
+PASS_BasoP_Vuckovic2020                       Whole_Blood                 pi 0.325  dAll -0.009 [0.016] retained 0.97 | top Spleen 0.084 [z 3.2] | rec Spleen TRUE/TRUE
+PASS_Eosino_Vuckovic2020                      Whole_Blood                 pi 0.167  dAll -0.006 [0.009] retained 0.96 | top Spleen 0.036 [z 2.9] | rec Spleen TRUE/TRUE
+PASS_Glaucoma_Craig2020                       Artery_Aorta                pi 0.152  dAll -0.000 [0.005] retained 1.00 | top Artery_Tibial 0.048 [z 2.8] | rec Artery_Tibial TRUE/TRUE  (borderline)
+PASS_HDL                                      Adipose_Subcutaneous        pi 0.159  dAll -0.001 [0.003] retained 0.99 | top Breast_Mammary_Tissue 0.033 [z 2.5] | rec Adipose_Visceral_Omentum FALSE/TRUE
+PASS_HDL                                      Whole_Blood                 pi 0.098  dAll -0.004 [0.006] retained 0.96 | top Adipose_Subcutaneous 0.020 [z 1.7] | rec Spleen FALSE/FALSE
+PASS_LDL                                      Liver                       pi 0.203  dAll -0.020 [0.010] retained 0.90 | top Esophagus_Mucosa 0.028 [z 2.4] | rec Colon_Transverse FALSE/FALSE
+PASS_LymP_Vuckovic2020                        Whole_Blood                 pi 0.216  dAll -0.012 [0.012] retained 0.94 | top Artery_Tibial 0.139 [z 1.4] | rec Spleen FALSE/FALSE
+PASS_MDD_Wray2018                             Whole_Blood                 pi 0.068  dAll 0.006 [0.005] retained 1.09 | top Lung 0.013 [z 2.4] | rec Spleen FALSE/TRUE
+PASS_MonoP_Vuckovic2020                       Whole_Blood                 pi 0.247  dAll 0.012 [0.014] retained 1.05 | top Spleen 0.054 [z 2.7] | rec Spleen TRUE/TRUE
+UKB_460K.biochemistry_AspartateAminotransferase Liver                       pi 0.077  dAll -0.001 [0.003] retained 0.99 | top Minor_Salivary_Gland 0.006 [z 1.7] | rec Colon_Transverse FALSE/FALSE
+UKB_460K.biochemistry_Cholesterol             Liver                       pi 0.142  dAll -0.011 [0.008] retained 0.92 | top Pancreas 0.021 [z 1.5] | rec Colon_Transverse FALSE/FALSE
+UKB_460K.biochemistry_TotalBilirubin          Liver                       pi 0.110  dAll -0.006 [0.006] retained 0.94 | top Pancreas 0.014 [z 2.5] | rec Colon_Transverse FALSE/FALSE
+UKB_460K.biochemistry_TotalProtein            Cells_Cultured_fibroblasts  pi 0.081  dAll -0.020 [0.007] retained 0.75 | top Skin_Not_Sun_Exposed_Suprapubic 0.012 [z 1.9] | rec Nerve_Tibial FALSE/FALSE
+UKB_460K.biochemistry_TotalProtein            Whole_Blood                 pi 0.079  dAll -0.009 [0.005] retained 0.89 | top Spleen 0.014 [z 2.3] | rec Spleen TRUE/TRUE
+UKB_460K.blood_PLATELET_COUNT                 Heart_Left_Ventricle        pi 0.091  dAll -0.008 [0.005] retained 0.92 | top Heart_Atrial_Appendage 0.031 [z 2.5] | rec Heart_Atrial_Appendage TRUE/TRUE
+UKB_460K.blood_PLATELET_COUNT                 Whole_Blood                 pi 0.053  dAll 0.004 [0.006] retained 1.07 | top Adipose_Subcutaneous 0.015 [z 2.0] | rec Spleen FALSE/FALSE
+UKB_460K.blood_RBC_DISTRIB_WIDTH              Liver                       pi 0.077  dAll 0.001 [0.004] retained 1.02 | top Esophagus_Muscularis 0.020 [z 1.0] | rec Colon_Transverse FALSE/FALSE
+UKB_460K.blood_RBC_DISTRIB_WIDTH              Whole_Blood                 pi 0.086  dAll -0.019 [0.008] retained 0.78 | top Adipose_Subcutaneous 0.039 [z 1.3] | rec Spleen FALSE/FALSE
+UKB_460K.blood_WHITE_COUNT                    Whole_Blood                 pi 0.210  dAll 0.015 [0.012] retained 1.07 | top Spleen 0.024 [z 1.2] | rec Spleen TRUE/TRUE
+UKB_460K.bp_DIASTOLICadjMEDz                  Artery_Aorta                pi 0.078  dAll 0.001 [0.003] retained 1.02 | top Artery_Tibial 0.023 [z 2.8] | rec Artery_Tibial TRUE/TRUE
+UKB_460K.repro_NumberChildrenEverBorn_Pooled  Brain_Cerebellum            pi 0.075  dAll -0.002 [0.005] retained 0.97 | top Esophagus_Muscularis 0.010 [z 1.2] | rec Esophagus_Muscularis TRUE/TRUE
+
+Recipient hits, 20 non-borderline pairs: strict 8/20, top-2 10/20; mean-score rule 0/20
+Recipient hits, all 21: strict 9/21, top-2 11/21
+Median retained (20 pairs): 0.97; median |dAll|/SE: 0.96
+Median max|dpi|: main 0.023, control_A 0.012, control_B 0.010
+control_B PASS_Glaucoma_Craig2020 rm Artery_Aorta: top_dpi rank 1 of 39 (control max 0.022); |dAll| rank 34 of 39 (control max 0.017)
+control_B PASS_HDL rm Adipose_Subcutaneous: top_dpi rank 4 of 38 (control max 0.044); |dAll| rank 30 of 38 (control max 0.011)
+control_B PASS_HDL rm Whole_Blood: top_dpi rank 5 of 38 (control max 0.044); |dAll| rank 17 of 38 (control max 0.011)
+control_B PASS_LDL rm Liver: top_dpi rank 3 of 39 (control max 0.056); |dAll| rank 1 of 39 (control max 0.017)

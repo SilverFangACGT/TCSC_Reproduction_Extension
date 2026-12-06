@@ -1,0 +1,9 @@
+key	value
+removal_sets	main,control_A,control_B
+main_fdr	0.05
+main_extra_pairs	PASS_Glaucoma_Craig2020:Artery_Aorta
+control_fdr	0.1
+control_A_seed	20261129
+control_B_traits	PASS_LDL,PASS_HDL,PASS_Glaucoma_Craig2020
+custom_removals	none
+default_design	1

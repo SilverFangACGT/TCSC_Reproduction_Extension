@@ -1,0 +1,23 @@
+# ---- inputs obtained by `bash tcsc.sh setup` (never committed; may be symlinks)
+/external
+/data/TWAS_sumstats
+
+# ---- your own runs and job logs
+/runs/
+/logs/
+/verification/VERIFY.txt
+/verification/comparison_with_committed.tsv
+
+# ---- the paper's supplementary workbooks (Springer Nature; not redistributed)
+*.xlsx
+
+# ---- run-time artefacts
+work/
+*.R.out
+*.R.err
+__pycache__/
+*.pyc
+Rplots.pdf
+.Rhistory
+.RData
+.DS_Store

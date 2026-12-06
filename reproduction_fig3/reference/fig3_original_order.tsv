@@ -1,0 +1,32 @@
+axis	position	label
+row	1	WHRadjBMI
+row	2	HDL
+row	3	DBP
+row	4	Glaucoma
+row	5	BMI
+row	6	Fecundity
+row	7	FEV1/FVC
+row	8	Total Protein
+row	9	Cereb. Cortex Ar.
+row	10	Platelet Count
+row	11	AST
+row	12	RBC width
+row	13	Total Cholesterol
+row	14	Bilirubin
+row	15	LDL
+row	16	Hypothyroidism
+row	17	WBC Count
+row	18	Eosinophil Count
+row	19	Lymphocyte Count
+row	20	MDD
+row	21	Monocyte Count
+row	22	Basophil Count
+column	1	Adipose_Subcutaneous
+column	2	Artery_Aorta
+column	3	Brain_Cerebellum
+column	4	Esophagus_Muscularis
+column	5	Cells_Cultured_fibroblasts
+column	6	Heart_Left_Ventricle
+column	7	Liver
+column	8	Thyroid
+column	9	Whole_Blood

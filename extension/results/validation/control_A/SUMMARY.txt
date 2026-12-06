@@ -1,0 +1,2 @@
+control_A: 17 conditions, 17 complete, 0 missing 
+VERDICT: COMPLETE

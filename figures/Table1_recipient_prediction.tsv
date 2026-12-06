@@ -1,0 +1,9 @@
+removed_tissue	removals	predicted_recipient	r	second_recipient	r_second	top1_hits	top2_hits
+Whole_Blood	10	Spleen	0.74	Lung	0.73	5	6
+Liver	5	Colon_Transverse	0.72	Stomach	0.72	0	0
+Artery_Aorta	2	Artery_Tibial	0.89	Nerve_Tibial	0.85	2	2
+Adipose_Subcutaneous	1	Adipose_Visceral_Omentum	0.88	Breast_Mammary_Tissue	0.87	0	1
+Brain_Cerebellum	1	Esophagus_Muscularis	0.79	Nerve_Tibial	0.78	1	1
+Cells_Cultured_fibroblasts	1	Nerve_Tibial	0.80	Adipose_Subcutaneous	0.80	0	0
+Heart_Left_Ventricle	1	Heart_Atrial_Appendage	0.84	Adipose_Visceral_Omentum	0.79	1	1
+Total	21					9	11

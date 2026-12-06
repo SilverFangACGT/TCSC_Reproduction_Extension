@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository, please cite it as below, and cite the original TCSC paper and software
+  (listed under "references"), on which all of this work depends.
+title: "TCSC: reproduction of the real-data analysis and a leave-one-tissue-out extension"
+type: software
+authors:
+  - family-names: Fang
+    given-names: Silver (Kuanyang)
+    affiliation: Carnegie Mellon University
+date-released: "2026-12-05"
+license: GPL-3.0-only
+abstract: >-
+  Reproduces the real-data analysis (Fig. 3) of Amariuta, Siewert-Rocks and Price (2023) from the authors' released
+  inputs and code, and extends it with leave-one-tissue-out and control experiments that ask where the estimated
+  contribution of a prioritized tissue goes when that tissue is removed from the panel. One configuration file and
+  one driver script rerun and verify every result.
+keywords:
+  - TCSC
+  - reproducibility
+  - TWAS
+  - heritability
+  - GTEx
+references:
+  - type: article
+    title: "Modeling tissue co-regulation estimates tissue-specific contributions to disease"
+    authors:
+      - family-names: Amariuta
+        given-names: Tiffany
+      - family-names: Siewert-Rocks
+        given-names: Katherine
+      - family-names: Price
+        given-names: Alkes L.
+    journal: "Nature Genetics"
+    volume: 55
+    issue: 9
+    start: 1503
+    end: 1511
+    year: 2023
+    doi: 10.1038/s41588-023-01474-z
+  - type: software
+    title: "TCSC"
+    authors:
+      - family-names: Amariuta
+        given-names: Tiffany
+    year: 2023
+    doi: 10.5281/zenodo.8030594
+    url: "https://github.com/TiffanyAmariuta/TCSC"
+    notes: "Commit 8cdd0c4701b410af3afd12a5b09dd4b569e6e904 was used. Licensed under GPL-3.0."
+  - type: software
+    title: "Claude Code"
+    authors:
+      - name: Anthropic
+    year: 2026
+    url: "https://claude.com/claude-code"
+    notes: "AI coding agent used to write and run the code of this repository (models Claude Opus 5.5, Claude Sonnet 5.5, Claude Fable 5.2). See the AI use statement at the end of the README."
