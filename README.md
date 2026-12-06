@@ -400,11 +400,11 @@ Disk: authors' repository 4.5 GB, TWAS statistics 0.17 GB, conda environment 0.9
 - The z-score of the largest gainer is a maximum over 38 tissues and is not a valid test; significance flips between
   the full and the reduced fit are threshold effects of the FDR procedure ([`extension/README.md`](extension/README.md)).
 
-## Citation, licence, acknowledgements
+## Citation, license, acknowledgments
 
 If you use this repository, cite the original paper and software (above) and this repository ([`CITATION.cff`](CITATION.cff)).
 
-The repository is distributed under the **GNU GPL v3.0** ([`LICENSE`](LICENSE)), the licence of the TCSC software,
+The repository is distributed under the **GNU GPL v3.0** ([`LICENSE`](LICENSE)), the license of the TCSC software,
 because `extension/analysis/Run_TCSC_removal.R` is a modified copy of the authors' `Run_TCSC.R`. Which files come from
 the authors, which are modified, and which are ours is set out in [`NOTICE.md`](NOTICE.md). All inputs are public
 summary-level files; no individual-level or controlled-access data are used or included. The paper's supplementary
@@ -418,12 +418,12 @@ We thank the authors of TCSC for releasing their code, inputs and results, which
 This repository was built with the help of a generative AI coding agent.
 
 - **Tool.** Claude Code (Anthropic) with the models Claude Opus 5.5 and Claude Fable 5.2.
-- **What it did.** Under the author's direction, Claude Code set up the R environment; debugged the job,
-  comparison, analysis and plotting scripts, the pipeline driver (`tcsc.sh`) and the M1–M4 modifications in
-  `Run_TCSC_removal.R`; submitted the jobs; checked discrepancies between our results and the authors'; and drafted
-  this documentation.
+- **What it did.** Under the author's direction, Claude Code set up the R environment; debugged the analysis scripts;
+  wrote the plotting scripts and the pipeline driver (`tcsc.sh`); checked discrepancies between our results and the authors';
+  organized the repository structure; helped draft the documentation.
 - **What the author did.** Silver (Kuanyang) Fang chose the paper, the scope and the question; decided the design of
-  the extension (which tissues to remove, the two control sets, the metrics, predicting the recipients before any main run); wrote the original analysis code and used Claude Code to debug.
+  the extension (which tissues to remove, the two control sets, the metrics, predicting the recipients before any main run);
+  wrote the original analysis code (the M1-M4 modifications in Run_TCSC_removal.R); used Claude Code to debug.
 - **Why the results do not rest on trusting the AI.** The code is checked against external ground truth: the
   reproduction against the authors' published results (18,240 values), the modified script against the authors'
   unmodified script (78 traits) and against the authors' own 23-tissue analysis (10,944 values). `bash tcsc.sh verify`
