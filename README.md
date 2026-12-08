@@ -1,7 +1,6 @@
 # TCSC: reproduction of the real-data analysis and a leave-one-tissue-out extension
 
-Tissue co-regulation score regression (TCSC; Amariuta, Siewert-Rocks & Price, *Nat Genet* 2023) estimates, for each
-tissue, the share of a trait's SNP-heritability that is mediated by gene expression in that tissue. This repository
+Tissue co-regulation score regression (TCSC; Amariuta, Siewert-Rocks & Price, *Nat Genet* 2023) estimates, for each tissue, the share of a trait's SNP-heritability that is mediated by gene expression in that tissue. This repository
 
 1. **reproduces** the paper's main real-data result (Fig. 3: 78 traits × 39 GTEx meta-tissues) from the authors'
    released inputs and code, and
