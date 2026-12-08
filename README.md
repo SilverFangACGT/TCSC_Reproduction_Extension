@@ -415,7 +415,7 @@ We thank the authors of TCSC for releasing their code, inputs and results, which
 
 ## AI use statement
 
-This repository was built with the help of a generative AI coding agent.
+This repository was built with the help of generative AI coding agents.
 
 - **Tool.** Claude Code (Anthropic) with the models Claude Opus 5.5 and Claude Fable 5.2.
 - **What it did.** Under the author's direction, Claude Code set up the R environment; debugged the analysis scripts;
@@ -424,9 +424,5 @@ This repository was built with the help of a generative AI coding agent.
 - **What the author did.** Silver (Kuanyang) Fang chose the paper, the scope and the question; decided the design of
   the extension (which tissues to remove, the two control sets, the metrics, predicting the recipients before any main run);
   wrote the original analysis code (the M1-M4 modifications in Run_TCSC_removal.R); used Claude Code to debug.
-- **Why the results do not rest on trusting the AI.** The code is checked against external ground truth: the
-  reproduction against the authors' published results (18,240 values), the modified script against the authors'
-  unmodified script (78 traits) and against the authors' own 23-tissue analysis (10,944 values). `bash tcsc.sh verify`
-  repeats these checks on any rerun.
 
 To cite the tool: Anthropic (2026). *Claude Code* [software]. <https://claude.com/claude-code>. Models: Claude Opus 5.5, Claude Fable 5.2.
